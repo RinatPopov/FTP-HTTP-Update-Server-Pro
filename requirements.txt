@@ -1,0 +1,4 @@
+customtkinter
+pystray
+schedule
+Pillow
