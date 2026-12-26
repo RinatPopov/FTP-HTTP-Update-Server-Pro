@@ -23,7 +23,7 @@
    ```
 2. Запустите программу (для изменения `hosts` и правил Firewall требуется запуск от имени Администратора):
    ```bash
-   python update_server.py
+   python UpdateServerPro.py
    ```
 3. При первом запуске автоматически создастся файл настроек `server_config.ini`.
 
