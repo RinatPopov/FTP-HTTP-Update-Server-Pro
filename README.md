@@ -17,7 +17,7 @@
 
 1. Клонируйте репозиторий и установите зависимости:
    ```bash
-   git clone [https://github.com](https://github.com/RinatPopov/FTP-HTTP-Update-Server-Pro)
+   git clone https://github.com/RinatPopov/FTP-HTTP-Update-Server-Pro
    cd FTP-HTTP-Update-Server-Pro
    pip install -r requirements.txt
    ```
